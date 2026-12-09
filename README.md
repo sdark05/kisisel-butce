@@ -1,4 +1,5 @@
 # 💰 Cüzdanım – Kişisel Bütçe Yönetimi
+🔗 **Canlı Demo:** https://kisisel-butce.netlify.app
 
 **Personal Finance** uygulaması: gelir ve giderlerini ekle, listele, güncelle, sil; kategorilere göre harcamalarını, bütçe limitlerini ve birikim hedeflerini takip et. Tüm veriler tarayıcının **LocalStorage** alanında saklanır.
 
