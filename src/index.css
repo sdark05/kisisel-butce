@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Tekrar kullanılan küçük bileşen sınıfları */
+@utility btn {
+  @apply inline-flex cursor-pointer items-center justify-center gap-1.5 rounded-xl px-4 py-2.5 text-sm font-semibold transition active:scale-[.98];
+}
+@utility btn-primary {
+  @apply btn bg-indigo-600 text-white shadow-md shadow-indigo-600/20 hover:bg-indigo-700;
+}
+@utility btn-ghost {
+  @apply btn text-slate-600 hover:bg-slate-100;
+}
+@utility icon-btn {
+  @apply cursor-pointer rounded-lg p-1.5 text-slate-400 transition hover:bg-slate-100;
+}
+@utility input {
+  @apply w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-800 outline-none transition placeholder:text-slate-400 focus:border-indigo-400 focus:ring-4 focus:ring-indigo-100;
+}
+@utility label {
+  @apply mb-1.5 block text-xs font-semibold text-slate-600;
+}
+@utility error {
+  @apply mt-1 text-xs font-medium text-rose-600;
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: translateY(8px) scale(.98); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes fade {
+  from { opacity: 0; }
+}
+.animate-pop { animation: pop .18s ease-out; }
+.animate-fade { animation: fade .18s ease-out; }
